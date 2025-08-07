@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Base colors - soft and airy */
+    --background: 45 25% 98%;
+    --foreground: 240 15% 25%;
+
+    /* Card colors - warm whites */
+    --card: 0 0% 100%;
+    --card-foreground: 240 15% 25%;
+
+    /* Popover colors */
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 15% 25%;
+
+    /* Primary - soft lavender purple */
+    --primary: 270 40% 75%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 270 45% 70%;
+
+    /* Secondary - mint green */
+    --secondary: 150 30% 85%;
+    --secondary-foreground: 150 80% 25%;
+    --secondary-hover: 150 35% 80%;
+
+    /* Muted - very light beige */
+    --muted: 45 20% 95%;
+    --muted-foreground: 240 10% 55%;
+
+    /* Accent - soft coral/peach */
+    --accent: 15 60% 85%;
+    --accent-foreground: 15 80% 30%;
+    --accent-hover: 15 65% 80%;
+
+    /* Destructive - soft red */
+    --destructive: 0 60% 75%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --border: 240 10% 88%;
+    --input: 240 10% 92%;
+    --ring: 270 40% 75%;
+
+    /* Zen theme specific colors */
+    --zen-purple: 270 40% 75%;
+    --zen-mint: 150 30% 85%;
+    --zen-peach: 15 60% 85%;
+    --zen-cream: 45 25% 95%;
+    --zen-soft-gray: 240 8% 90%;
+
+    /* Gradients */
+    --gradient-zen: linear-gradient(135deg, hsl(var(--zen-purple)) 0%, hsl(var(--zen-mint)) 100%);
+    --gradient-soft: linear-gradient(180deg, hsl(var(--background)) 0%, hsl(var(--zen-cream)) 100%);
+
+    --radius: 1rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark mode - deep navy with warm undertones */
+    --background: 240 15% 12%;
+    --foreground: 45 25% 92%;
+
+    /* Card colors - slightly lighter navy */
+    --card: 240 15% 16%;
+    --card-foreground: 45 25% 92%;
+
+    /* Popover colors */
+    --popover: 240 15% 16%;
+    --popover-foreground: 45 25% 92%;
+
+    /* Primary - brighter lavender for dark mode */
+    --primary: 270 50% 80%;
+    --primary-foreground: 240 15% 12%;
+    --primary-hover: 270 55% 85%;
+
+    /* Secondary - brighter mint */
+    --secondary: 150 40% 70%;
+    --secondary-foreground: 240 15% 12%;
+    --secondary-hover: 150 45% 75%;
+
+    /* Muted - dark gray */
+    --muted: 240 10% 20%;
+    --muted-foreground: 240 8% 70%;
+
+    /* Accent - warmer peach */
+    --accent: 15 70% 75%;
+    --accent-foreground: 240 15% 12%;
+    --accent-hover: 15 75% 80%;
+
+    /* Destructive */
+    --destructive: 0 70% 70%;
+    --destructive-foreground: 240 15% 12%;
+
+    /* Borders and inputs */
+    --border: 240 10% 25%;
+    --input: 240 10% 22%;
+    --ring: 270 50% 80%;
+
+    /* Dark zen colors */
+    --zen-purple: 270 50% 80%;
+    --zen-mint: 150 40% 70%;
+    --zen-peach: 15 70% 75%;
+    --zen-cream: 240 12% 18%;
+    --zen-soft-gray: 240 8% 25%;
+
+    /* Dark gradients */
+    --gradient-zen: linear-gradient(135deg, hsl(var(--zen-purple)) 0%, hsl(var(--zen-mint)) 100%);
+    --gradient-soft: linear-gradient(180deg, hsl(var(--background)) 0%, hsl(var(--zen-cream)) 100%);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-poppins;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-medium;
+  }
+}
